@@ -25,7 +25,7 @@ My research lies at the intersection of **statistical machine learning and biome
   <a href="{{ '/news/jsm-2026/' | relative_url }}">
     A Two-Stage Modeling Approach to Risk Prediction with High-Dimensional Two-Phase Data
   </a>
-  at the Biometrics Section during the 2026 Joint Statistical Meetings (JSM) in Boston, MA.
+  at the Biometrics Section during the 2026 JSM in Boston, MA.
 </li>
   </ul>
 </div>
