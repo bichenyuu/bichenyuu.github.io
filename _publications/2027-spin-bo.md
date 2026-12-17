@@ -12,4 +12,5 @@ description: >
 image: "/images/publications/spin-bo-overview.webp"
 image_alt: "SPIN-BO combines response and representation transfer to select batches of variants. On bZIP, it achieved a 95.0% mean optimum-success rate at 200 target assays."
 paperurl: "https://openreview.net/forum?id=lZ6sbeII1Q"
+code: "https://github.com/chenyubi-code/SPIN-BO"
 ---
