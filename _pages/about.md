@@ -16,6 +16,11 @@ My research lies at the intersection of **statistical machine learning and biome
 <div class="news-box" role="region" aria-labelledby="news-heading" tabindex="0">
   <ul>
     <li>
+      <strong>[December 17, 2026]:</strong> Our paper
+      <a href="https://openreview.net/forum?id=lZ6sbeII1Q">SPIN-BO: Source-Guided Protein–Protein Interaction Discovery for New Targets</a>
+      has been accepted to the <strong>ICLR 2027</strong>! 🎉
+    </li>
+    <li>
       <strong>[August 4, 2026]:</strong> Presented the poster
   <a href="{{ '/news/jsm-2026/' | relative_url }}">
     A Two-Stage Modeling Approach to Risk Prediction with High-Dimensional Two-Phase Data
